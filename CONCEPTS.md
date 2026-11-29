@@ -133,7 +133,7 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] the stocks
 - [x] a bribed member of the Watch
 - [x] to skim a cut
-- [ ] a hidden compartment
+- [x] a hidden compartment
 - [ ] the Duke's mercenaries (the Bronze Guardians)
 - [ ] to run a con
 - [ ] stolen jewelry
