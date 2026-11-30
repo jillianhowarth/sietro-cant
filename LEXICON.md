@@ -121,3 +121,4 @@
 - **a keeper** — a bribed member of the Watch — *literally: a person who tends channels, locks, or gates* — *extends: Water & the law* — "The canal keeper's been loose with the gates lately." (Day 120)
 - **to work the rake** — to skim a cut from profits — *literally: to use a rake to gather and settle salt in production pans* — *extends: Salt & labor* — "He's been working the rake on the morning shift." (Day 121)
 - **a heel** — a hidden compartment for storing contraband — *literally: the back of a high-heeled Carnival shoe* — *extends: Masks & Carnival* — "The shipment waits in the heels before moving." (Day 122)
+- **the growers** — the Duke's mercenaries — *literally: people who cultivate plants* — *extends: Ivy & gardens* — "The growers are setting up at the north entrance." (Day 123)
