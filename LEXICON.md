@@ -122,3 +122,4 @@
 - **to work the rake** — to skim a cut from profits — *literally: to use a rake to gather and settle salt in production pans* — *extends: Salt & labor* — "He's been working the rake on the morning shift." (Day 121)
 - **a heel** — a hidden compartment for storing contraband — *literally: the back of a high-heeled Carnival shoe* — *extends: Masks & Carnival* — "The shipment waits in the heels before moving." (Day 122)
 - **the growers** — the Duke's mercenaries — *literally: people who cultivate plants* — *extends: Ivy & gardens* — "The growers are setting up at the north entrance." (Day 123)
+- **set the paint** — to run a con — *literally: fixing face paint so it lasts* — *extends: Masks & Carnival* — "She's setting the paint before the market shift." (Day 124)
