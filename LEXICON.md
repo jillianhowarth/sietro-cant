@@ -124,3 +124,4 @@
 - **the growers** — the Duke's mercenaries — *literally: people who cultivate plants* — *extends: Ivy & gardens* — "The growers are setting up at the north entrance." (Day 123)
 - **set the paint** — to run a con — *literally: fixing face paint so it lasts* — *extends: Masks & Carnival* — "She's setting the paint before the market shift." (Day 124)
 - **the harvest** — stolen jewelry — *literally: the annual salt harvest from the Flats* — *extends: Salt & labor* — "Get the harvest loaded before the tide turns." (Day 125)
+- **a gall** — a poison feud between nobles — *literally: an abnormal growth on a plant, caused by parasites or disease* — *extends: Ivy & gardens* — "There's a gall spreading through the garden plot—the head gardener's worried it'll kill the whole season." (Day 126)
