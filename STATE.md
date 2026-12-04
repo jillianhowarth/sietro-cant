@@ -1,6 +1,6 @@
-Day: 126
+Day: 127
 Family counts:
-- Water & the law: 16
+- Water & the law: 17
 - Salt & labor: 20
 - Sea & boats: 24
 - Masks & Carnival: 17
@@ -8,10 +8,10 @@ Family counts:
 - Crows & gallows: 17
 - The north wind: 14
 Recent terms (do not echo these nouns):
-- to work the rake
 - a keeper
 - the roost
 - the weight
 - to cure
 - the harvest
 - a gall
+- to run the lock

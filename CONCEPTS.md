@@ -138,7 +138,7 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] to run a con
 - [x] stolen jewelry
 - [x] a noble's poison feud
-- [ ] to blackmail
+- [x] to blackmail
 - [ ] a black-market good
 - [ ] a salt-farmer turned smuggler
 - [ ] to eavesdrop
