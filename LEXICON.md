@@ -127,3 +127,4 @@
 - **a gall** — a poison feud between nobles — *literally: an abnormal growth on a plant, caused by parasites or disease* — *extends: Ivy & gardens* — "There's a gall spreading through the garden plot—the head gardener's worried it'll kill the whole season." (Day 126)
 - **to run the lock** — to blackmail — *literally: to navigate a canal lock* — *extends: Water & the law* — "The smugglers won't move their stash while she runs the lock on them." (Day 127)
 - **a draft** — a black-market good — *literally: a current of air through a space* — *extends: The north wind* — "The draft's coming through the warehouse again." (Day 128)
+- **a freeze** — a salt-farmer turned smuggler — *literally: a hard freeze of weather* — *extends: The north wind* — "The old Flats crew caught freeze early this year." (Day 129)
