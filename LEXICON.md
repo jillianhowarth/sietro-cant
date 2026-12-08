@@ -129,3 +129,4 @@
 - **a draft** — a black-market good — *literally: a current of air through a space* — *extends: The north wind* — "The draft's coming through the warehouse again." (Day 128)
 - **a freeze** — a salt-farmer turned smuggler — *literally: a hard freeze of weather* — *extends: The north wind* — "The old Flats crew caught freeze early this year." (Day 129)
 - **opening a shutter** — eavesdropping — *literally: opening a window shutter to let in the breeze* — *extends: The north wind* — "Always open a shutter if strangers are talking close by." (Day 130)
+- **the snowfall** — joining the Collective; being recruited into the organization — *literally: a northern snowstorm* — *extends: The north wind* — "The snowfall reached the docks last night." (Day 131)
