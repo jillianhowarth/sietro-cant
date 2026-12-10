@@ -131,3 +131,4 @@
 - **opening a shutter** — eavesdropping — *literally: opening a window shutter to let in the breeze* — *extends: The north wind* — "Always open a shutter if strangers are talking close by." (Day 130)
 - **the snowfall** — joining the Collective; being recruited into the organization — *literally: a northern snowstorm* — *extends: The north wind* — "The snowfall reached the docks last night." (Day 131)
 - **to roost** — to tail someone, to observe them — *literally: where a bird settles and perches* — *extends: Crows & gallows* — "I roosted him from the Withered Bloom all the way to the docks." (Day 132)
+- **silencing the bell** — leaving a family alive, sparing them from execution — *literally: preventing a bell from ringing* — *extends: Crows & gallows* — "He silenced the bell—the whole crew walks." (Day 133)
