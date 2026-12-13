@@ -147,7 +147,7 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] leaving a family alive
 - [x] to shake someone down
 - [x] tribute night
-- [ ] to double-cross
+- [x] to double-cross
 - [ ] to collect a debt
 - [ ] to swear silence
 - [ ] to flee

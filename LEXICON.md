@@ -134,3 +134,4 @@
 - **silencing the bell** — leaving a family alive, sparing them from execution — *literally: preventing a bell from ringing* — *extends: Crows & gallows* — "He silenced the bell—the whole crew walks." (Day 133)
 - **to pump** — to shake someone down, to extort money through threat — *literally: to operate a water pump* — *extends: Water & the law* — "The gate guard's pumping everyone at the North Gate." (Day 134)
 - **the raking** — tribute night, when extraction of payment is due — *literally: the raking of salt in pans during harvest* — *extends: Salt & labor* — "The raking comes in three days." (Day 135)
+- **to shift the face** — to double-cross, to change allegiance in secret — *literally: to change which mask you wear at Carnival* — *extends: Masks & Carnival* — "She shifted her face when the tide pulled away." (Day 136)
