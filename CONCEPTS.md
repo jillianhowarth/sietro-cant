@@ -149,7 +149,7 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] tribute night
 - [x] to double-cross
 - [x] to collect a debt
-- [ ] to swear silence
+- [x] to swear silence
 - [ ] to flee
 - [ ] to lie low
 - [ ] to signal danger
