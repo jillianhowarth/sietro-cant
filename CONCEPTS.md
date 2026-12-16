@@ -150,7 +150,7 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] to double-cross
 - [x] to collect a debt
 - [x] to swear silence
-- [ ] to flee
+- [x] to flee
 - [ ] to lie low
 - [ ] to signal danger
 - [ ] to ambush
