@@ -138,3 +138,4 @@
 - **draw the sack** — to collect a debt — *literally: to pull salt sacks from the pans* — *extends: Salt & labor* — "Draw the sack before the season turns." (Day 137)
 - **take the fog** — to swear silence, to make an oath of secrecy — *literally: sheltering in fog* — *extends: Water & the law* — "Before we go any further, we take the fog between us." (Day 138)
 - **to costume** — to flee, to escape — *literally: to put on a costume for Carnival* — *extends: Masks & Carnival* — "Better to costume before the season closes." (Day 139)
+- **earth up** — to lie low — *literally: to pile soil around the base of plants for protection* — *extends: Ivy & gardens* — "Give them time—they're earthing up with the spring." (Day 140)

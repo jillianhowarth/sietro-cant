@@ -63,3 +63,7 @@ A debt owed is never forgotten, and it moves through the web like tide through t
 ## Convention 14 — The keeper hears what the keeper hears
 
 A compromised Watch member knows what buys silence and what draws attention. They've tasted enough of both sides to smell a trap. Never speak cant to a keeper unless you're sure the keeper's already bought. A word that proves you, once spoken, is a word the Watch will hunt.
+
+## Convention 15 — The broken feed the growing
+
+When a fence goes dark or a crew scatters, the cant doesn't mark it as ending—it's a turning. What breaks down feeds what grows next. That's why those who lay low understand the shape of the underworld: it's patient, rooted in soil made from what failed before. The calm way the cant speaks of ruin is because ruin is just the cycle turning.
