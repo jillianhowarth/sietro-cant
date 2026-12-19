@@ -140,3 +140,4 @@
 - **to costume** — to flee, to escape — *literally: to put on a costume for Carnival* — *extends: Masks & Carnival* — "Better to costume before the season closes." (Day 139)
 - **earth up** — to lie low — *literally: to pile soil around the base of plants for protection* — *extends: Ivy & gardens* — "Give them time—they're earthing up with the spring." (Day 140)
 - **rattle the shutters** — to signal danger — *literally: when shutters rattle in the wind* — *extends: The north wind* — "Better rattle the shutters before we go out—something's coming." (Day 141)
+- **to roost** — to ambush, to position suddenly for an attack — *literally: (of a bird, especially a crow or rook) to land and settle on a perch* — *extends: Crows & gallows* — "The crew roosted on the warehouse roof after the fog rolled in." (Day 142)
