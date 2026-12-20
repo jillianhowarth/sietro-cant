@@ -1,6 +1,6 @@
-Day: 142
+Day: 143
 Family counts:
-- Water & the law: 19
+- Water & the law: 20
 - Salt & labor: 22
 - Sea & boats: 24
 - Masks & Carnival: 19
@@ -8,10 +8,10 @@ Family counts:
 - Crows & gallows: 20
 - The north wind: 19
 Recent terms (do not echo these nouns):
-- take the fog
 - draw the sack
 - to shift the face
 - the raking
 - to pump
 - rattle the shutters
 - to roost
+- to run the stone
