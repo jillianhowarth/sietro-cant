@@ -143,3 +143,4 @@
 - **to roost** — to ambush, to position suddenly for an attack — *literally: (of a bird, especially a crow or rook) to land and settle on a perch* — *extends: Crows & gallows* — "The crew roosted on the warehouse roof after the fog rolled in." (Day 142)
 - **to run the stone** — to leave the criminal life and go straight — *literally: to traverse exposed tidal stones when the tide recedes* — *extends: Water & the law* — "Since spring, he's been running the stone; says the work is honest now." (Day 143)
 - **to pluck the feather** — to inform on the family, to snitch — *literally: to remove a feather from a bird* — *extends: Crows & gallows* — "He came to the meeting plucking the feather—everyone knew he was done with us." (Day 144)
+- **to sweat** — to fence stolen goods — *literally: to labor in the heat* — *extends: Salt & labor* — "They're sweating a shipment through the night." (Day 145)
