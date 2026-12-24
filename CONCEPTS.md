@@ -158,6 +158,6 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] to snitch on the family
 - [x] to fence stolen goods
 - [x] to smuggle salt
-- [ ] to disappear someone
+- [x] to disappear someone
 - [ ] to fix a deal
 - [ ] to keep watch
