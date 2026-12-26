@@ -147,3 +147,4 @@
 - **to fetch the draft** — to smuggle salt — *literally: to bring in the cold air from the north* — *extends: The north wind* — "The wind's up; we're fetching the draft by dawn." (Day 146)
 - **washing** — to dispose of a person; to make someone disappear — *literally: laundry work; washing clothes* — *extends: Water & the law* — "The washing must be done by the next tide" (Day 147)
 - **to tend** — to secure a deal, to fix an agreement in place — *literally: to care for and maintain ivy or garden vines* — *extends: Ivy & gardens* — "Tend it clean before the thaw." (Day 148)
+- **to weather** — to keep watch, to maintain vigilance — *literally: to endure harsh weather* — *extends: The north wind* — "She weathered the warehouse all night" (Day 149)
