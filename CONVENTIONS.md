@@ -67,3 +67,7 @@ A compromised Watch member knows what buys silence and what draws attention. The
 ## Convention 15 — The broken feed the growing
 
 When a fence goes dark or a crew scatters, the cant doesn't mark it as ending—it's a turning. What breaks down feeds what grows next. That's why those who lay low understand the shape of the underworld: it's patient, rooted in soil made from what failed before. The calm way the cant speaks of ruin is because ruin is just the cycle turning.
+
+## Convention 16 — The cant holds its breath
+
+When the Watch tightens—arrests sweep the streets, nooses fill the platform—the cant goes sparse. Words multiply risk. The underworld speaks less, listens more, waits for the heat to pass. The deepest business moves in the quietest cant: a look, a nod, a marked coin.

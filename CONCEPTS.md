@@ -161,3 +161,4 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] to disappear someone
 - [x] to fix a deal
 - [x] to keep watch
+- [x] a feather trader

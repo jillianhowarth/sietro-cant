@@ -148,3 +148,4 @@
 - **washing** — to dispose of a person; to make someone disappear — *literally: laundry work; washing clothes* — *extends: Water & the law* — "The washing must be done by the next tide" (Day 147)
 - **to tend** — to secure a deal, to fix an agreement in place — *literally: to care for and maintain ivy or garden vines* — *extends: Ivy & gardens* — "Tend it clean before the thaw." (Day 148)
 - **to weather** — to keep watch, to maintain vigilance — *literally: to endure harsh weather* — *extends: The north wind* — "She weathered the warehouse all night" (Day 149)
+- **a feather trader** — an intermediary between operations — *literally: someone who trades in feathers for Carnival masks* — *extends: Masks & Carnival* — "The feather trader's been keeping odd hours lately." (Day 150)
