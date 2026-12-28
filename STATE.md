@@ -1,6 +1,6 @@
-Day: 150
+Day: 151
 Family counts:
-- Water & the law: 21
+- Water & the law: 22
 - Salt & labor: 23
 - Sea & boats: 24
 - Masks & Carnival: 20
@@ -8,10 +8,10 @@ Family counts:
 - Crows & gallows: 21
 - The north wind: 21
 Recent terms (do not echo these nouns):
-- to pluck the feather
 - to sweat
 - to fetch the draft
 - washing
 - to tend
 - to weather
 - a feather trader
+- to mark the hour
