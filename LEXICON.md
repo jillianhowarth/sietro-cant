@@ -151,3 +151,4 @@
 - **a feather trader** — an intermediary between operations — *literally: someone who trades in feathers for Carnival masks* — *extends: Masks & Carnival* — "The feather trader's been keeping odd hours lately." (Day 150)
 - **to mark the hour** — to understand and work around the Watch's shift rotation — *literally: to notice and record the time* — *extends: Water & the law* — "They mark the hour when the tide turns in the market square." (Day 151)
 - **to wear the paint** — to maintain a false identity or cover story — *literally: to apply and keep on theatrical face paint during Carnival* — *extends: Masks & Carnival* — "She's wearing the paint down at the maskmakers'." (Day 152)
+- **shoot** — a junior noble seeking advancement — *literally: a new branch growth on a plant* — *extends: Ivy & gardens* — "A fresh shoot's already got the gardener's attention." (Day 153)
