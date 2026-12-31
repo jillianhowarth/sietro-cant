@@ -152,3 +152,4 @@
 - **to mark the hour** — to understand and work around the Watch's shift rotation — *literally: to notice and record the time* — *extends: Water & the law* — "They mark the hour when the tide turns in the market square." (Day 151)
 - **to wear the paint** — to maintain a false identity or cover story — *literally: to apply and keep on theatrical face paint during Carnival* — *extends: Masks & Carnival* — "She's wearing the paint down at the maskmakers'." (Day 152)
 - **shoot** — a junior noble seeking advancement — *literally: a new branch growth on a plant* — *extends: Ivy & gardens* — "A fresh shoot's already got the gardener's attention." (Day 153)
+- **to graft** — to mark someone for the trade, initiating them into the underworld — *literally: grafting a plant cutting onto rootstock* — *extends: Ivy & gardens* — "The graft took well this season." (Day 154)
