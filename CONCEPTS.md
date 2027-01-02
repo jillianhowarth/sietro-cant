@@ -167,3 +167,4 @@ Format each line EXACTLY as "- [ ] concept" so a single grep can find the next o
 - [x] a junior noble seeking advancement
 - [x] to mark for the trade
 - [x] a spy
+- [x] a night run

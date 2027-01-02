@@ -154,3 +154,4 @@
 - **shoot** — a junior noble seeking advancement — *literally: a new branch growth on a plant* — *extends: Ivy & gardens* — "A fresh shoot's already got the gardener's attention." (Day 153)
 - **to graft** — to mark someone for the trade, initiating them into the underworld — *literally: grafting a plant cutting onto rootstock* — *extends: Ivy & gardens* — "The graft took well this season." (Day 154)
 - **a guest** — a spy — *literally: a visitor staying at a place* — *extends: Masks & Carnival* — "We've a guest at the house this month." (Day 155)
+- **the third bell** — a night run (an operation done at night) — *literally: the third ringing of bells in the night watch* — *extends: Crows & gallows* — "We'll do it at the third bell." (Day 156)
